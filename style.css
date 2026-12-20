@@ -1,0 +1,28 @@
+:root{--bg:#fbfbf9;--ink:#22252a;--accent:#8a6d3b;--line:#e3e0d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",sans-serif;line-height:1.9}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:22px 6vw;border-bottom:1px solid var(--line)}
+.logo{font-size:1.3rem;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:.12em}
+nav{display:flex;gap:24px}nav a{color:var(--ink);text-decoration:none;font-size:.95rem}
+.hero{padding:100px 6vw 90px;max-width:900px}
+.hero-note{color:var(--accent);letter-spacing:.22em;font-size:.82rem}
+.hero h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.35;margin:.4em 0;font-weight:600}
+.button{display:inline-block;margin-top:24px;padding:13px 30px;background:var(--ink);color:#fff;text-decoration:none}
+.section{padding:80px 6vw;max-width:1100px;margin:0 auto}
+.section.alt{background:#f3f1ea;max-width:none}
+.section.alt>*{max-width:1100px;margin-left:auto;margin-right:auto}
+h2{font-size:1.7rem;letter-spacing:.08em}
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.plan-grid article{background:#fff;border:1px solid var(--line);padding:30px}
+.price{color:var(--accent);font-weight:700;font-size:1.1rem}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+figure{margin:0}.ph{aspect-ratio:4/5}
+.ph1{background:linear-gradient(160deg,#d8cfc0,#a89a83)}
+.ph2{background:linear-gradient(160deg,#c9d2d8,#8fa3ad)}
+.ph3{background:linear-gradient(160deg,#e2d5c8,#b49b84)}
+figcaption{padding-top:10px;font-size:.9rem}
+dl div{display:flex;gap:32px;border-bottom:1px solid var(--line);padding:14px 0}
+dt{width:120px;font-weight:700}dd{margin:0}
+footer{padding:40px 6vw;border-top:1px solid var(--line)}
+.concept{font-size:.85rem;opacity:.75}
+@media(max-width:700px){.plan-grid,.gallery{grid-template-columns:1fr}nav{gap:14px}}
