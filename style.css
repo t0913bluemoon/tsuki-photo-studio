@@ -26,3 +26,5 @@ dt{width:120px;font-weight:700}dd{margin:0}
 footer{padding:40px 6vw;border-top:1px solid var(--line)}
 .concept{font-size:.85rem;opacity:.75}
 @media(max-width:700px){.plan-grid,.gallery{grid-template-columns:1fr}nav{gap:14px}}
+
+.hero-photo{margin:52px 0 0}.hero-photo img{width:100%;height:auto;display:block}.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
