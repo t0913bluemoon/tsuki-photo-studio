@@ -42,3 +42,5 @@ nav a:hover{border-bottom-color:var(--accent);color:var(--accent)}
   nav a{font-size:.88rem}
 }
 .logo,nav a{white-space:nowrap}
+
+.copyright{font-size:.85rem;letter-spacing:.06em}
